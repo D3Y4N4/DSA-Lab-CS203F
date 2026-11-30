@@ -24,7 +24,7 @@
 | **Course Name & Code** | Data Structures and Algorithms Lab (`CS-203F`) |
 | **Program & Semester** | B.Tech CSE — Semester III |
 | **Academic Session** | August – December (2026–27) |
-| **Submitted By** | **Anuj Kumar Thakur** (Roll No: `25CS06`) |
+| **Submitted By** | **Dev Kumar Singh** (Roll No: `25CS65`) |
 | **Submitted To** | **Mrs. Geeta** *(Associate Professor)* |
 
 ---
@@ -54,7 +54,7 @@ Sum:    8x^3 + 4x^2 + 1x^1 + 8x^0
 =================================================================
 ```
 
-> 📄 **Lab Document Included:** [`DSA_Lab_File_Anuj_Kumar_Thakur.docx`](./DSA_Lab_File_Anuj_Kumar_Thakur.docx)
+> 📄 **Lab Document Included:** [`Lab_File.pdf`](./Lab_File.pdf)
 
 ---
 
